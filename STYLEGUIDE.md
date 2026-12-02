@@ -6,26 +6,29 @@ values — change the look of the whole site by editing them there.
 
 ## Palette
 
-| Token | Hex | Use |
-|---|---|---|
-| `--moss-900` | `#2F3B2A` | Darkest moss, body text on light backgrounds |
-| `--moss-700` | `#4A5D43` | Primary brand color — nav, headings, buttons |
-| `--moss-500` | `#6E8363` | Mid accents, links, icon strokes |
-| `--moss-300` | `#A9B99F` | Soft accents, hover tints |
-| `--platinum-100`| `#F5F5F2` | Page background |
-| `--platinum-300`| `#E5E4E2` | Platinum — card backgrounds, section dividers |
-| `--platinum-500`| `#C7C6C3` | Borders, rules |
-| `--ink` | `#1F241C` | Primary text |
-| `--white` | `#FFFFFF` | Cards on dark sections, contrast text |
+| Token | Hex | Name | Use |
+|---|---|---|---|
+| `--green-900` | `#273a20` | — | Darkest green, hover/emphasis states |
+| `--green-700` | `#344d2a` | Dark Spruce | Primary brand color — header/nav, buttons, headings, contact card |
+| `--green-500` | `#71826a` | — | Mid accents, hover borders |
+| `--green-300` | `#aeb8aa` | — | Soft tint — chips, founder photo circles |
+| `--platinum` | `#eef0f2` | Platinum | Page background, light text on green |
+| `--platinum-tint`| `#e4e8e7` | — | Alternating section background (green-tinted platinum) |
+| `--silver` | `#b2aca9` | Silver | Borders, dividers, muted elements |
+| `--saffron` | `#e8bd11` | Saffron | Accent — active nav state, lang-switch active, hover highlight. Used sparingly. |
+| `--ink` | `#20261b` | — | Primary text |
+| `--white` | `#ffffff` | — | Cards, contrast text on green |
 
-Moss green is the brand color (used for the logo mark, nav, buttons, section
-labels); platinum is the neutral it sits on (backgrounds, cards, dividers).
-Avoid introducing extra hues — tints/shades of the two above cover every use
-case, which is what keeps the site feeling designed rather than decorated.
+Green (Dark Spruce) is the dominant brand color — it carries the header/nav,
+buttons, headings and the contact section, not just small accents. Platinum
+and silver are the neutrals it sits on. Saffron is a deliberate highlight
+color: reserved for state changes people should notice (the active nav link,
+the selected language, an email-link hover) — if everything is saffron,
+nothing is.
 
 ## Type
 
-- Headings: **Fraunces** (serif, Google Fonts) — gives the moss/platinum
+- Headings: **Fraunces** (serif, Google Fonts) — gives the green/platinum
   palette some warmth so it doesn't read as purely corporate.
 - Body/UI: **Inter** (sans, Google Fonts) — neutral, highly legible at small
   sizes for data-heavy content.
@@ -44,22 +47,28 @@ case, which is what keeps the site feeling designed rather than decorated.
 
 ## Components
 
-- **Buttons**: moss-700 fill, platinum-100 text, `--radius`, no drop shadow —
-  flat, confident, not skeuomorphic.
-- **Cards** (founders, projects): platinum-300 background, 1px platinum-500
-  border, no shadow by default; subtle lift (`translateY(-2px)` + border
-  color to moss-500) on hover.
-- **Nav**: sticky, platinum-100 background with a bottom hairline border;
-  active section link underlined in moss-700.
+- **Header/nav**: solid `--green-700` background (sticky), light platinum
+  text and logo. Active/hover nav links turn saffron. Mobile dropdown uses
+  `--green-900` for contrast against the lighter header.
+- **Buttons**: green-700 fill, platinum text, `--radius`, no drop shadow —
+  flat, confident, not skeuomorphic. Hover deepens to green-900.
+- **Cards** (founders, projects): white background, 1px silver border, no
+  shadow by default; subtle lift (`translateY(-2px)` + border color to
+  green-500) on hover.
 - **Language switch**: top-right of the nav, a two-segment pill (`NL`/`EN`),
-  platinum-500 border, active segment filled moss-700 on platinum-100 text.
+  green-300 border on the green header; the active segment fills saffron
+  with dark ink text — the one place saffron carries a background, by design.
+- **Contact card**: green-700 fill, white heading/email; email hover turns
+  saffron.
 
 ## Logo
 
 Placeholder wordmark/monogram lives inline in `index.html` (`<svg class="logo-mark">`,
-a moss-700 circle with a platinum "B" monogram) and `assets/favicon.svg`.
-Swap in a real logo file when the organisation has one — keep the same moss/
-platinum relationship (mark on a light platinum field, or inverted on moss).
+a platinum circle with a Dark-Spruce "B" monogram — inverted from the green
+header so it stays legible) and `assets/favicon.svg` (green circle, platinum
+"B", for the browser tab where the background isn't green). Swap in a real
+logo file when the organisation has one — keep the same green/platinum
+relationship.
 
 ## Voice
 
