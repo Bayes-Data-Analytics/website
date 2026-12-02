@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="nl">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bayes Data Analytics</title>
-  <meta name="description" content="Bayes Data Analytics — data analytics and research." />
+  <meta name="description" content="Bayes Data Analytics — data-analyse en onderzoek." />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -24,50 +24,57 @@
         </svg>
         Bayes Data Analytics
       </a>
-      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round">
-          <line x1="3" y1="6" x2="21" y2="6" />
-          <line x1="3" y1="12" x2="21" y2="12" />
-          <line x1="3" y1="18" x2="21" y2="18" />
-        </svg>
-      </button>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#founders">Founders</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="#about" data-i18n="nav.about">Over ons</a></li>
+          <li><a href="#founders" data-i18n="nav.founders">Oprichters</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projecten</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+        <div class="lang-switch" role="group" aria-label="Taal" data-i18n-aria="lang.switch">
+          <button type="button" class="lang-btn active" data-lang="nl">NL</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button class="nav-toggle" aria-label="Schakel navigatie" data-i18n-aria="nav.toggle" aria-expanded="false">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
     </div>
   </nav>
 
   <header class="hero">
     <div class="container">
       <span class="eyebrow">Bayes Data Analytics</span>
-      <h1>Data analytics, done rigorously.</h1>
-      <p class="lede">
-        <!-- PLACEHOLDER: one or two sentences on what Bayes Data Analytics does and for whom. -->
-        We help organisations turn data into decisions — combining statistical
-        rigour with practical, hands-on delivery.
+      <h1 data-i18n="hero.title">Data-analyse, rigoureus aangepakt.</h1>
+      <p class="lede" data-i18n="hero.lede">
+        <!-- PLACEHOLDER: one or two sentences on what Bayes Data Analytics does and for whom, in both Dutch (here) and English (js/i18n.js). -->
+        We helpen organisaties data om te zetten in beslissingen — met
+        statistische grondigheid en praktische, hands-on uitvoering.
       </p>
-      <a href="#contact" class="btn">Get in touch</a>
+      <a href="#contact" class="btn" data-i18n="hero.cta">Neem contact op</a>
     </div>
   </header>
 
   <section id="about">
     <div class="container">
       <div class="section-head">
-        <span class="eyebrow">About us</span>
-        <h2>Who we are</h2>
-        <!-- PLACEHOLDER: replace with the real "about us" copy (2-4 short paragraphs). -->
-        <p>
-          Bayes Data Analytics is an independent data analytics practice. We work
-          with organisations that want to make better decisions with the data
-          they already have — through analysis, modelling and clear reporting,
-          rather than one-off dashboards nobody opens again.
+        <span class="eyebrow" data-i18n="about.eyebrow">Over ons</span>
+        <h2 data-i18n="about.title">Wie we zijn</h2>
+        <!-- PLACEHOLDER: replace with the real "about us" copy (2-4 short paragraphs), in both Dutch (here) and English (js/i18n.js). -->
+        <p data-i18n="about.p1">
+          Bayes Data Analytics is een onafhankelijke praktijk voor data-analyse.
+          We werken met organisaties die betere beslissingen willen nemen op
+          basis van de data die ze al hebben — door analyse, modellering en
+          heldere rapportage, in plaats van eenmalige dashboards die niemand
+          meer opent.
         </p>
-        <p>
-          We favour rigorous methods, transparent assumptions and results people
-          can actually act on.
+        <p data-i18n="about.p2">
+          We geven de voorkeur aan rigoureuze methoden, transparante aannames
+          en resultaten waar mensen daadwerkelijk mee aan de slag kunnen.
         </p>
       </div>
     </div>
@@ -76,22 +83,22 @@
   <section id="founders">
     <div class="container">
       <div class="section-head">
-        <span class="eyebrow">Founders</span>
-        <h2>Who we are behind it</h2>
+        <span class="eyebrow" data-i18n="founders.eyebrow">Oprichters</span>
+        <h2 data-i18n="founders.title">Wie erachter staan</h2>
       </div>
       <div class="grid">
-        <!-- PLACEHOLDER: one card per founder — replace initials, name, role, bio. Duplicate the <article> for more founders. -->
+        <!-- PLACEHOLDER: one card per founder — replace initials, name, role, bio in both Dutch (here) and English (js/i18n.js). Duplicate the <article> for more founders. -->
         <article class="card">
           <div class="founder-photo">FW</div>
-          <h3>Founder name</h3>
-          <p class="founder-role">Co-founder</p>
-          <p>Short bio — background, specialisation, what they focus on at Bayes Data Analytics.</p>
+          <h3 data-i18n="founder1.name">Naam oprichter</h3>
+          <p class="founder-role" data-i18n="founder1.role">Mede-oprichter</p>
+          <p data-i18n="founder1.bio">Korte bio — achtergrond, specialisatie, waar deze persoon zich bij Bayes Data Analytics op richt.</p>
         </article>
         <article class="card">
           <div class="founder-photo">XX</div>
-          <h3>Founder name</h3>
-          <p class="founder-role">Co-founder</p>
-          <p>Short bio — background, specialisation, what they focus on at Bayes Data Analytics.</p>
+          <h3 data-i18n="founder2.name">Naam oprichter</h3>
+          <p class="founder-role" data-i18n="founder2.role">Mede-oprichter</p>
+          <p data-i18n="founder2.bio">Korte bio — achtergrond, specialisatie, waar deze persoon zich bij Bayes Data Analytics op richt.</p>
         </article>
       </div>
     </div>
@@ -100,32 +107,32 @@
   <section id="projects">
     <div class="container">
       <div class="section-head">
-        <span class="eyebrow">Projects</span>
-        <h2>What we're working on</h2>
+        <span class="eyebrow" data-i18n="projects.eyebrow">Projecten</span>
+        <h2 data-i18n="projects.title">Waar we aan werken</h2>
       </div>
       <div class="grid">
-        <!-- PLACEHOLDER: one card per project/engagement — replace title, tags, description. Duplicate the <article> for more. -->
+        <!-- PLACEHOLDER: one card per project/engagement — replace title, tags, description in both Dutch (here) and English (js/i18n.js). Duplicate the <article> for more. -->
         <article class="card">
-          <h3>Project name</h3>
+          <h3 data-i18n="project1.title">Projectnaam</h3>
           <div>
-            <span class="project-tag">Tag</span>
-            <span class="project-tag">Tag</span>
+            <span class="project-tag" data-i18n="project1.tag1">Tag</span>
+            <span class="project-tag" data-i18n="project1.tag2">Tag</span>
           </div>
-          <p>Short description of the project or engagement, and the outcome or goal.</p>
+          <p data-i18n="project1.desc">Korte beschrijving van het project of de opdracht, en het beoogde resultaat.</p>
         </article>
         <article class="card">
-          <h3>Project name</h3>
+          <h3 data-i18n="project2.title">Projectnaam</h3>
           <div>
-            <span class="project-tag">Tag</span>
+            <span class="project-tag" data-i18n="project2.tag1">Tag</span>
           </div>
-          <p>Short description of the project or engagement, and the outcome or goal.</p>
+          <p data-i18n="project2.desc">Korte beschrijving van het project of de opdracht, en het beoogde resultaat.</p>
         </article>
         <article class="card">
-          <h3>Project name</h3>
+          <h3 data-i18n="project3.title">Projectnaam</h3>
           <div>
-            <span class="project-tag">Tag</span>
+            <span class="project-tag" data-i18n="project3.tag1">Tag</span>
           </div>
-          <p>Short description of the project or engagement, and the outcome or goal.</p>
+          <p data-i18n="project3.desc">Korte beschrijving van het project of de opdracht, en het beoogde resultaat.</p>
         </article>
       </div>
     </div>
@@ -135,8 +142,8 @@
     <div class="container">
       <div class="contact-card">
         <div>
-          <h2>Get in touch</h2>
-          <p style="color: var(--platinum-300); margin: 0;">We're happy to hear from you.</p>
+          <h2 data-i18n="contact.title">Neem contact op</h2>
+          <p style="color: var(--platinum-300); margin: 0;" data-i18n="contact.subtitle">We horen graag van je.</p>
         </div>
         <a class="email" href="mailto:info@bayesda.nl">info@bayesda.nl</a>
       </div>
@@ -145,10 +152,11 @@
 
   <footer>
     <div class="container">
-      <p style="margin:0;">&copy; <span id="year"></span> Bayes Data Analytics. All rights reserved.</p>
+      <p style="margin:0;">&copy; <span id="year"></span> Bayes Data Analytics. <span data-i18n="footer.rights">Alle rechten voorbehouden.</span></p>
     </div>
   </footer>
 
+  <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

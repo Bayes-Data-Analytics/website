@@ -51,6 +51,8 @@ case, which is what keeps the site feeling designed rather than decorated.
   color to moss-500) on hover.
 - **Nav**: sticky, platinum-100 background with a bottom hairline border;
   active section link underlined in moss-700.
+- **Language switch**: top-right of the nav, a two-segment pill (`NL`/`EN`),
+  platinum-500 border, active segment filled moss-700 on platinum-100 text.
 
 ## Logo
 
