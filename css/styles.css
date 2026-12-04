@@ -5,7 +5,7 @@
    ========================================================================== */
 
 :root {
-  /* Color — brand palette: Dark Spruce (green), Platinum, Silver, Saffron */
+  /* Color — brand palette: Dark Spruce (green), Platinum, Silver, Dusk Blue */
   --green-900: #273a20;   /* darkest green — hover/emphasis */
   --green-700: #344d2a;   /* Dark Spruce — primary brand, header */
   --green-500: #71826a;   /* mid green — secondary accents on light bg */
@@ -13,8 +13,8 @@
   --platinum: #eef0f2;    /* page background */
   --platinum-tint: #e4e8e7; /* alternating section background, green-tinted */
   --silver: #b2aca9;      /* borders, dividers, muted elements */
-  --saffron: #e8bd11;     /* accent — active states, highlights, used sparingly */
-  --saffron-ink: #4a3c05; /* text on saffron backgrounds */
+  --accent: #355070;      /* Dusk Blue — accent fills on light backgrounds, used sparingly */
+  --accent-light: #a4b0bf; /* lightened Dusk Blue — accent text/underlines on the dark green header (contrast) */
   --ink: #20261b;
   --white: #ffffff;
 
@@ -168,7 +168,7 @@ img, svg { display: block; max-width: 100%; }
 
 .lang-btn + .lang-btn { border-left: 1px solid var(--green-300); }
 
-.lang-btn.active { background: var(--saffron); color: var(--saffron-ink); }
+.lang-btn.active { background: var(--accent); color: var(--white); }
 .lang-btn:hover:not(.active) { background: rgba(238, 240, 242, 0.15); }
 
 .nav-links a {
@@ -180,8 +180,8 @@ img, svg { display: block; max-width: 100%; }
 
 .nav-links a.active,
 .nav-links a:hover {
-  color: var(--saffron);
-  border-bottom-color: var(--saffron);
+  color: var(--accent-light);
+  border-bottom-color: var(--accent-light);
 }
 
 .nav-toggle {
@@ -283,7 +283,7 @@ section:nth-of-type(even) { background: var(--platinum-tint); }
 
 .contact-card h2 { color: var(--white); }
 .contact-card a.email { color: var(--white); font-size: var(--step-2); font-weight: 600; }
-.contact-card a.email:hover { color: var(--saffron); }
+.contact-card a.email:hover { color: var(--accent-light); }
 
 /* ---------- Footer ---------- */
 footer {
