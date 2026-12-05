@@ -32,7 +32,7 @@
       'about.eyebrow': 'About us',
       'about.title': 'Who we are',
       'about.p1': 'Bayes Data Analytics is a young startup founded by two engineers with an entrepreneurial streak. We bring together experience in data analytics and AI, dashboarding, governance and project management — built up in IT, healthcare and the sustainable energy sector — to help organisations make better, data-informed decisions.',
-      'about.p2': 'We favour rigorous methods, transparent assumptions and results people can actually act on.',
+      'about.p2': "Our approach is innovative, attentive and practical. We stand out because we understand that the value of data analytics lies in helping a team actually act on it — not in delivering just another dashboard.",
       'founders.eyebrow': 'Founders',
       'founders.title': 'Who we are behind it',
       'founder1.name': 'Felix van Waveren',
