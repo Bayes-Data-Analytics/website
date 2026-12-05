@@ -14,21 +14,17 @@ values — change the look of the whole site by editing them there.
 | `--green-300` | `#aeb8aa` | — | Soft tint — chips, founder photo circles |
 | `--platinum` | `#eef0f2` | Platinum | Page background, light text on green |
 | `--platinum-tint`| `#e4e8e7` | — | Alternating section background (green-tinted platinum) |
-| `--silver` | `#b2aca9` | Silver | Borders, dividers, muted elements |
-| `--accent` | `#355070` | Dusk Blue | Accent fill — lang-switch active pill. Used sparingly. |
-| `--accent-light` | `#a4b0bf` | — | Lightened Dusk Blue — accent text/underlines on the dark green header, where the literal Dusk Blue lacks contrast |
+| `--silver` | `#b2aca9` | Silver | Borders, dividers, muted elements — also the one highlight color for state changes (active nav link, selected language, email-link hover) |
 | `--ink` | `#20261b` | — | Primary text |
 | `--white` | `#ffffff` | — | Cards, contrast text on green |
 
 Green (Dark Spruce) is the dominant brand color — it carries the header/nav,
 buttons, headings and the contact section, not just small accents. Platinum
-and silver are the neutrals it sits on. Dusk Blue is a deliberate highlight
-color: reserved for state changes people should notice (the active nav link,
-the selected language, an email-link hover) — if everything is accented,
-nothing is. Because Dusk Blue is itself a dark color, text/underline uses on
-the dark green header use `--accent-light` (a lightened tint) instead of the
-literal brand hex, purely for legibility — fills (like the lang-switch pill)
-use the literal `--accent`.
+and silver are the neutrals it sits on. Three colors, no fourth accent:
+silver doubles as the highlight for state changes people should notice (the
+active nav link, the selected language, an email-link hover) — it's light
+enough to read clearly against the dark green header without needing a
+separate tint.
 
 ## Type
 
@@ -52,18 +48,18 @@ use the literal `--accent`.
 ## Components
 
 - **Header/nav**: solid `--green-700` background (sticky), light platinum
-  text and logo. Active/hover nav links turn `--accent-light`. Mobile
-  dropdown uses `--green-900` for contrast against the lighter header.
+  text and logo. Active/hover nav links turn silver. Mobile dropdown uses
+  `--green-900` for contrast against the lighter header.
 - **Buttons**: green-700 fill, platinum text, `--radius`, no drop shadow —
   flat, confident, not skeuomorphic. Hover deepens to green-900.
 - **Cards** (founders, projects): white background, 1px silver border, no
   shadow by default; subtle lift (`translateY(-2px)` + border color to
   green-500) on hover.
 - **Language switch**: top-right of the nav, a two-segment pill (`NL`/`EN`),
-  green-300 border on the green header; the active segment fills `--accent`
-  with white text — the one place Dusk Blue carries a background, by design.
+  green-300 border on the green header; the active segment fills silver
+  with dark green text.
 - **Contact card**: green-700 fill, white heading/email; email hover turns
-  `--accent-light`.
+  silver.
 
 ## Logo
 

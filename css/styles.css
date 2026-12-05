@@ -5,16 +5,14 @@
    ========================================================================== */
 
 :root {
-  /* Color — brand palette: Dark Spruce (green), Platinum, Silver, Dusk Blue */
+  /* Color — brand palette: Dark Spruce (green), Platinum, Silver */
   --green-900: #273a20;   /* darkest green — hover/emphasis */
   --green-700: #344d2a;   /* Dark Spruce — primary brand, header */
   --green-500: #71826a;   /* mid green — secondary accents on light bg */
   --green-300: #aeb8aa;   /* soft green tint — chips, subtle backgrounds */
   --platinum: #eef0f2;    /* page background */
   --platinum-tint: #e4e8e7; /* alternating section background, green-tinted */
-  --silver: #b2aca9;      /* borders, dividers, muted elements */
-  --accent: #355070;      /* Dusk Blue — accent fills on light backgrounds, used sparingly */
-  --accent-light: #a4b0bf; /* lightened Dusk Blue — accent text/underlines on the dark green header (contrast) */
+  --silver: #b2aca9;      /* borders, dividers, muted elements, highlight on dark green */
   --ink: #20261b;
   --white: #ffffff;
 
@@ -168,7 +166,7 @@ img, svg { display: block; max-width: 100%; }
 
 .lang-btn + .lang-btn { border-left: 1px solid var(--green-300); }
 
-.lang-btn.active { background: var(--accent); color: var(--white); }
+.lang-btn.active { background: var(--silver); color: var(--green-900); }
 .lang-btn:hover:not(.active) { background: rgba(238, 240, 242, 0.15); }
 
 .nav-links a {
@@ -180,8 +178,8 @@ img, svg { display: block; max-width: 100%; }
 
 .nav-links a.active,
 .nav-links a:hover {
-  color: var(--accent-light);
-  border-bottom-color: var(--accent-light);
+  color: var(--silver);
+  border-bottom-color: var(--silver);
 }
 
 .nav-toggle {
@@ -283,7 +281,7 @@ section:nth-of-type(even) { background: var(--platinum-tint); }
 
 .contact-card h2 { color: var(--white); }
 .contact-card a.email { color: var(--white); font-size: var(--step-2); font-weight: 600; }
-.contact-card a.email:hover { color: var(--accent-light); }
+.contact-card a.email:hover { color: var(--silver); }
 
 /* ---------- Footer ---------- */
 footer {
