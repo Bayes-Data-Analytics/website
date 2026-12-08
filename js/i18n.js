@@ -50,7 +50,6 @@
       'project1.tag2': 'Agritech',
       'project1.desc': "For a market garden in North Holland, we're building a predictive resource planner: a tool that uses machine learning to forecast how much future harvests will need, based on historical and real-time data.",
       'contact.title': 'Get in touch',
-      'contact.subtitle': "We're happy to hear from you.",
       'footer.rights': 'All rights reserved.'
     }
   };
