@@ -299,12 +299,19 @@ section:nth-of-type(even) { background: var(--platinum-tint); }
   align-items: center;
   text-align: center;
   justify-content: center;
-  color: var(--ink);
 }
 .project-cta h3 { color: var(--green-700); }
-.project-cta:hover h3 { color: var(--green-900); }
-.project-cta .cta-arrow { color: var(--green-500); margin: var(--space-1) 0 var(--space-2); }
 .project-cta p { margin: 0; }
+.project-cta .cta-arrow {
+  display: inline-flex;
+  color: var(--green-500);
+  margin-top: var(--space-2);
+  transition: color 0.15s ease, transform 0.15s ease;
+}
+.project-cta .cta-arrow:hover {
+  color: var(--green-900);
+  transform: translateY(3px);
+}
 
 /* ---------- Contact ---------- */
 .contact-card {

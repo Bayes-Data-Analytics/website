@@ -19,7 +19,8 @@
     description: 'Bayes Data Analytics — data analytics and research.',
     aria: {
       'lang.switch': 'Language',
-      'nav.toggle': 'Toggle navigation'
+      'nav.toggle': 'Toggle navigation',
+      'projects.cta.scroll': 'Scroll to contact'
     },
     text: {
       'nav.about': 'About',
