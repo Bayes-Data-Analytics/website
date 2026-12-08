@@ -243,13 +243,13 @@ section:nth-of-type(even) { background: var(--platinum-tint); }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 35%;
+  object-position: center 45%;
   display: block;
 }
 
 .founder-photo img.zoom {
-  transform: scale(1.3);
-  object-position: center 38%;
+  transform: scale(1.55);
+  object-position: center 40%;
 }
 
 .founder-head {
@@ -268,7 +268,7 @@ section:nth-of-type(even) { background: var(--platinum-tint); }
   transition: opacity 0.15s ease;
 }
 .social-link:hover { opacity: 1; }
-.social-link img { display: block; }
+.social-link svg { display: block; }
 
 .founder-role {
   font-size: 0.85rem;
