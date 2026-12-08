@@ -231,7 +231,7 @@ section:nth-of-type(even) { background: var(--platinum-tint); }
 }
 
 .founder-photo {
-  width: 50%;
+  width: 65%;
   aspect-ratio: 1 / 1;
   border-radius: 50%;
   background: var(--green-300);
