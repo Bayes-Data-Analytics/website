@@ -293,6 +293,19 @@ section:nth-of-type(even) { background: var(--platinum-tint); }
   margin: 0 0.4rem 0.4rem 0;
 }
 
+.project-cta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  color: var(--ink);
+}
+.project-cta h3 { color: var(--green-700); }
+.project-cta:hover h3 { color: var(--green-900); }
+.project-cta .cta-arrow { color: var(--green-500); margin: var(--space-1) 0 var(--space-2); }
+.project-cta p { margin: 0; }
+
 /* ---------- Contact ---------- */
 .contact-card {
   background: var(--green-700);

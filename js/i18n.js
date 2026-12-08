@@ -49,6 +49,8 @@
       'project1.tag1': 'Machine learning',
       'project1.tag2': 'Agritech',
       'project1.desc': "For a market garden in North Holland, we're building a predictive resource planner: a tool that uses machine learning to forecast how much future harvests will need, based on historical and real-time data.",
+      'projects.cta.title': 'Your project here in the future?',
+      'projects.cta.desc': "We're always interested to hear what you're working on.",
       'contact.title': 'Get in touch',
       'footer.rights': 'All rights reserved.'
     }
