@@ -277,6 +277,7 @@ section:nth-of-type(even) { background: var(--platinum-tint); }
   color: var(--green-700);
   font-weight: 600;
 }
+.founder-role span { display: block; }
 
 /* ---------- Projects ---------- */
 .project-tag {
