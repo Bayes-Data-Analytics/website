@@ -36,6 +36,10 @@ platinum — an underline on nav links, a platinum fill on the language switch.
 - Brand: **Source Serif 4** (serif, Google Fonts, 600) — **only** for the
   company name/wordmark in the nav and the "B" monogram (`--font-brand`).
   Not for headings or body text.
+- All three are **self-hosted** (latin subset, `.woff2` in `assets/fonts/`,
+  declared via `@font-face` at the top of `styles.css`) — don't link Google
+  Fonts directly, since that sends visitors' IP addresses to Google (GDPR).
+  Adding a new weight/style means downloading that file too.
 - Scale: `--step-0` (16px body) up to `--step-5` (hero), defined as CSS
   variables in `styles.css` using a ~1.2 ratio. Don't hardcode font sizes in
   component rules — reference the step variables.

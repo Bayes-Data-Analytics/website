@@ -11,7 +11,11 @@ index.html        page content/sections (Dutch — the default language)
 css/styles.css     house style — colors, type, layout (tokens documented in STYLEGUIDE.md)
 js/i18n.js         English translations + NL/EN toggle logic
 js/main.js         mobile nav toggle + active-section highlighting
-assets/            logo/favicon
+404.html           page Cloudflare Pages serves for unknown URLs
+robots.txt         allows all crawlers
+_headers           Cloudflare Pages response headers (security + font caching)
+assets/            favicon, founder photos, self-hosted fonts, og-image.png
+                   (link-preview image for LinkedIn/WhatsApp, 1200×630)
 STYLEGUIDE.md      house style reference (moss green + platinum)
 ```
 
@@ -54,5 +58,24 @@ Intended host: **Cloudflare Pages**, connected to this GitHub repo.
 - Custom domain: `bayesda.nl` (DNS managed in Cloudflare, domain registered
   at TransIP)
 
-See the project notes shared in chat for the Cloudflare/TransIP DNS and
-`info@bayesda.nl` email routing setup steps.
+### Launch checklist
+
+1. Cloudflare → Workers & Pages → Create → Pages → connect the
+   `Bayes-Data-Analytics/website` repo (no build command, output `/`).
+   It goes live on a `*.pages.dev` URL first.
+2. Add `bayesda.nl` as a site in Cloudflare (free plan), then at TransIP
+   replace the nameservers with the two Cloudflare shows.
+3. Pages project → Custom domains → add `bayesda.nl` and `www.bayesda.nl`.
+4. Email → Email Routing → forward `info@bayesda.nl` to a personal inbox;
+   send a test mail.
+5. Check the link preview with LinkedIn's Post Inspector once live.
+6. **To do once registered:** add the KvK number (and BTW number, if any)
+   to the footer — legally required for a Dutch business website.
+
+### On/off switch
+
+To keep the site private until launch (or take it offline later), put
+**Cloudflare Access** in front of it: Zero Trust → Access → Applications →
+add a self-hosted app for `bayesda.nl` (and the `*.pages.dev` URL) with a
+policy allowing only your own email addresses. Removing/disabling that
+application makes the site public again. No code changes either way.
