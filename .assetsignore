@@ -1,0 +1,11 @@
+# Files in the repo that must NOT be published as part of the website.
+# Cloudflare (Workers static assets) uploads everything else in this folder.
+.git
+.gitignore
+.gitattributes
+.assetsignore
+.vscode
+.wrangler
+node_modules
+*.md
+wrangler.jsonc

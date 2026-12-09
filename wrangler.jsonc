@@ -1,0 +1,11 @@
+// Cloudflare Workers config — the site is static assets only (no Worker code).
+// Cloudflare's Git build runs `npx wrangler deploy`, which reads this file.
+{
+  "name": "website",
+  "compatibility_date": "2026-12-07",
+  "assets": {
+    "directory": ".",
+    // Serve 404.html (with a 404 status) for unknown URLs.
+    "not_found_handling": "404-page"
+  }
+}
