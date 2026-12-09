@@ -14,24 +14,28 @@ values — change the look of the whole site by editing them there.
 | `--green-300` | `#aeb8aa` | — | Soft tint — chips, founder photo circles |
 | `--platinum` | `#eef0f2` | Platinum | Page background, light text on green |
 | `--platinum-tint`| `#e4e8e7` | — | Alternating section background (green-tinted platinum) |
-| `--silver` | `#b2aca9` | Silver | Borders, dividers, muted elements — also the one highlight color for state changes (active nav link, selected language, email-link hover) |
+| `--silver` | `#b2aca9` | Silver | Borders, dividers, muted elements, email-link hover on the contact card — **not used in the header** |
 | `--ink` | `#20261b` | — | Primary text |
 | `--white` | `#ffffff` | — | Cards, contrast text on green |
 
 Green (Dark Spruce) is the dominant brand color — it carries the header/nav,
 buttons, headings and the contact section, not just small accents. Platinum
-and silver are the neutrals it sits on. Three colors, no fourth accent:
-silver doubles as the highlight for state changes people should notice (the
-active nav link, the selected language, an email-link hover) — it's light
-enough to read clearly against the dark green header without needing a
-separate tint.
+and silver are the neutrals it sits on. Three colors, no fourth accent.
+The header uses only green and platinum: no silver there. State changes in
+the header (active/hovered nav link, selected language) are shown with
+platinum — an underline on nav links, a platinum fill on the language switch.
 
 ## Type
 
-- Headings: **Fraunces** (serif, Google Fonts) — gives the green/platinum
-  palette some warmth so it doesn't read as purely corporate.
-- Body/UI: **Inter** (sans, Google Fonts) — neutral, highly legible at small
-  sizes for data-heavy content.
+- Headings: **Schibsted Grotesk** (sans, Google Fonts, 600/700) — a
+  newspaper grotesk: precise and plain, with enough character that the
+  green/platinum palette doesn't read as purely corporate.
+- Body/UI: **Instrument Sans** (sans, Google Fonts, 400–700) — slightly
+  narrower and warmer than a default UI sans, legible at small sizes; use
+  `font-variant-numeric: tabular-nums` for figures in tables/KPIs.
+- Brand: **Source Serif 4** (serif, Google Fonts, 600) — **only** for the
+  company name/wordmark in the nav and the "B" monogram (`--font-brand`).
+  Not for headings or body text.
 - Scale: `--step-0` (16px body) up to `--step-5` (hero), defined as CSS
   variables in `styles.css` using a ~1.2 ratio. Don't hardcode font sizes in
   component rules — reference the step variables.
@@ -48,7 +52,8 @@ separate tint.
 ## Components
 
 - **Header/nav**: solid `--green-700` background (sticky), light platinum
-  text and logo. Active/hover nav links turn silver. Mobile dropdown uses
+  text and logo. Active/hover nav links get a platinum underline (no silver
+  anywhere in the header). Mobile dropdown uses
   `--green-900` for contrast against the lighter header.
 - **Buttons**: green-700 fill, platinum text, `--radius`, no drop shadow —
   flat, confident, not skeuomorphic. Hover deepens to green-900.
@@ -56,7 +61,7 @@ separate tint.
   shadow by default; subtle lift (`translateY(-2px)` + border color to
   green-500) on hover.
 - **Language switch**: top-right of the nav, a two-segment pill (`NL`/`EN`),
-  green-300 border on the green header; the active segment fills silver
+  green-300 border on the green header; the active segment fills platinum
   with dark green text.
 - **Contact card**: green-700 fill, white heading/email; email hover turns
   silver.
@@ -64,8 +69,8 @@ separate tint.
 ## Logo
 
 Placeholder wordmark/monogram lives inline in `index.html` (`<svg class="logo-mark">`,
-a platinum circle with a Dark-Spruce "B" monogram — inverted from the green
-header so it stays legible) and `assets/favicon.svg` (green circle, platinum
+a Dark-Spruce circle with a 1.5px platinum edge and a platinum "B" in
+Source Serif 4 — the edge keeps it defined against the green header) and `assets/favicon.svg` (green circle, platinum
 "B", for the browser tab where the background isn't green). Swap in a real
 logo file when the organisation has one — keep the same green/platinum
 relationship.
